@@ -14,7 +14,7 @@ RA: 10736402
 # Diagramas de Sequencia
 
 ### ValidacaoCelular_Plano_Preferencias
-<img width="1500" height="1500" alt="DS1_ValidacaoCelular_Plano_Preferencias (1)" src="https://github.com/user-attachments/assets/7f74caed-0a9a-4e40-8887-eb2db752a7e1" />
+<img width="1000" height="1000" alt="DS1_ValidacaoCelular_Plano_Preferencias (1)" src="https://github.com/user-attachments/assets/7f74caed-0a9a-4e40-8887-eb2db752a7e1" />
 
 ### SelecaoRefeicoes
 <img width="3625" height="2008" alt="DS2_SelecaoRefeicoes" src="https://github.com/user-attachments/assets/178ba8c8-1b2a-4a2e-932d-00237db22561" />
