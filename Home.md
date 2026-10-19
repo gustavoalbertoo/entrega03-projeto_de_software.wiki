@@ -30,5 +30,5 @@ RA: 10736402
 
 # Diagrama de Classes de Projeto
 
-<img width="1500" height="1500" alt="DCP_DiagramaClassesProjeto" src="https://github.com/user-attachments/assets/55d9a775-5980-4081-8bd5-05504945f01c" />
+<img width="900" height="900" alt="DCP_DiagramaClassesProjeto" src="https://github.com/user-attachments/assets/55d9a775-5980-4081-8bd5-05504945f01c" />
 
