@@ -1,4 +1,4 @@
-# N1 - Entrega 3 - Sequencia de Telas e Lista de Classes Candidatas Identificadas
+# N1 - Entrega 3 - Diagrama de Sequencia e Diagrama de Classes de Projeto
 Turma: 04P
 
 ## Participantes do grupo:
@@ -28,4 +28,7 @@ RA: 10736402
 ### ProtocoloConfirmacao
 <img width="2170" height="910" alt="DS5_ProtocoloConfirmacao" src="https://github.com/user-attachments/assets/7f045301-89da-4f89-ac35-b06e23d87de8" />
 
+# Diagrama de Classes de Projeto
+
+<img width="3570" height="2488" alt="DCP_DiagramaClassesProjeto" src="https://github.com/user-attachments/assets/55d9a775-5980-4081-8bd5-05504945f01c" />
 
