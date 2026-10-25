@@ -16,7 +16,7 @@ RA: 10736402
 ## ValidacaoCelular_Plano_Preferencias
 ### Assinar Plano de Refeições, validação de celular, escolha do plano e preferências alimentares
 
-<img width="1250" height="200" alt="1_ValidacaoCelular_Plano_Preferencias" src="https://github.com/user-attachments/assets/f0ee44c2-a46c-4187-a37e-98ef59429023" />
+<img width="1250" height="475" alt="1_ValidacaoCelular_Plano_Preferencias" src="https://github.com/user-attachments/assets/f0ee44c2-a46c-4187-a37e-98ef59429023" />
 
 ## Checklist:
 
