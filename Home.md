@@ -20,7 +20,7 @@ RA: 10736402
 
 ## Checklist:
 
-<img width="803" height="802" alt="image" src="https://github.com/user-attachments/assets/fb0f663e-3759-4d26-b862-57b158a26c87" />
+<img width="1250" height="750" alt="image" src="https://github.com/user-attachments/assets/fb0f663e-3759-4d26-b862-57b158a26c87" />
 <img width="782" height="752" alt="image" src="https://github.com/user-attachments/assets/ae63922a-a255-4a6a-a247-fd58be09059b" />
 <img width="762" height="727" alt="image" src="https://github.com/user-attachments/assets/13de65c7-736d-4231-8819-0d323bae11ad" />
 <img width="743" height="638" alt="image" src="https://github.com/user-attachments/assets/9715f0b8-44d1-4e4f-a5c4-b381ff8cff8d" />
