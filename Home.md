@@ -50,7 +50,7 @@ RA: 10736402
 ## Pagamento
 ### Assinar Plano de Refeições, pagamento e ativação da assinatura 
 
-<img width="3592" height="1951" alt="4_Pagamento" src="https://github.com/user-attachments/assets/7ff8fb06-c51b-49d1-b743-5c71a38e0695" />
+<img width="1200" height="900" alt="4_Pagamento" src="https://github.com/user-attachments/assets/7ff8fb06-c51b-49d1-b743-5c71a38e0695" />
 
 ## Checklist:
 <img width="762" height="810" alt="image" src="https://github.com/user-attachments/assets/a91fa82d-e9c7-42c2-a264-c73115bdf482" />
