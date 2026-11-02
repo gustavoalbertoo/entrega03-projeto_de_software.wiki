@@ -28,7 +28,7 @@ RA: 10736402
 ## SelecaoRefeicoes
 ### Assinar Plano de Refeições, seleção de pratos principais, acompanhamentos e sobremesas
 
-<img width="1750" height="850" alt="2_SelecaoRefeicoes" src="https://github.com/user-attachments/assets/81e4ea64-64ed-4b77-a01f-1e43f21f1baf" />
+<img width="1200" height="900" alt="2_SelecaoRefeicoes" src="https://github.com/user-attachments/assets/81e4ea64-64ed-4b77-a01f-1e43f21f1baf" />
 
 ## Checklist:
 <img width="767" height="801" alt="image" src="https://github.com/user-attachments/assets/329bb2d4-25cd-4c38-9750-fd325c3827e7" />
